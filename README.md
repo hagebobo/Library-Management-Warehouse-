@@ -1,4 +1,4 @@
-# Library Data Warehouse Project - Group 12
+# Library Data Warehouse Project - Group 07
 
 **Project:** University Library Analytics Data Warehouse
 **Created:** 2026-01-31
@@ -6,7 +6,7 @@
 ## Project Structure
 
 ```
-Group12_LibraryDW/
+Group07_LibraryDW/
 ├── 01_Design_Document/        # Architecture, ERD, ETL flowcharts
 ├── 02_Final_Presentation/     # Presentation slides
 ├── 03_Database_Files/         # SQL scripts for database setup
